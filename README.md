@@ -10,7 +10,7 @@ Driven by a passion for defensive security, I am currently pursuing my B.Tech at
 
 | Skill                                                  | Associated Project         |
 |--------------------------------------------------------|----------------------------|
-| Splunk-AD Integration & Sysmon Forensics Lab           | <a href="https://google.com">Detection Lab</a>|
+| Splunk-AD Integration & Sysmon Forensics Lab           | <a href="https://github.com/Creator51/Splunk-AD-Integration-Sysmon-Forensics-Lab">Detection Lab</a>|
 
 
 ## Projects
